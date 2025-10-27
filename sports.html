@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спорт - Главная Газета</title>
+    <meta name="description" content="Последние новости спорта и технологий, стоящих за достижениями, от Главной Газеты.">
+    <meta name="keywords" content="новости спорта, киберспорт, спортивная аналитика">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50">
+
+    <div class="container mx-auto px-4 md:px-6">
+        <!-- Header -->
+        <header class="text-center py-10 border-b">
+            <a href="index.html">
+                <h1 class="font-serif text-6xl font-bold tracking-tight">Главная Газета</h1>
+            </a>
+            <p class="text-lg text-gray-500 mt-2">Профессиональная и авторитетная журналистика</p>
+        </header>
+
+        <!-- Navigation -->
+        <nav class="bg-white py-4 my-6 shadow-sm">
+            <ul class="flex justify-center items-center space-x-4 md:space-x-8 text-sm uppercase tracking-widest">
+                <li><a href="index.html" class="nav-link">Главная</a></li>
+                <li><a href="world.html" class="nav-link">Мир</a></li>
+                <li><a href="technology.html" class="nav-link">Технологии</a></li>
+                <li><a href="sports.html" class="nav-link text-accent font-bold">Спорт</a></li>
+                <li><a href="business.html" class="nav-link">Бизнес</a></li>
+                <li><a href="health.html" class="nav-link">Здоровье</a></li>
+                <li><a href="culture.html" class="nav-link">Культура</a></li>
+            </ul>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="py-8">
+            <h2 class="font-serif text-5xl font-bold text-center mb-12">Категория: Спорт</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Article Card -->
+                <div class="article-card bg-white rounded-lg overflow-hidden shadow-md">
+                    <a href="articles/sports/sample-article-2.html"><img src="https://picsum.photos/seed/sports1/600/400" alt="Изображение статьи" class="w-full h-48 object-cover"></a>
+                    <div class="p-6">
+                        <h3 class="font-serif text-2xl font-bold mt-2 mb-3 hover:text-accent">
+                            <a href="articles/sports/sample-article-2.html">Спортсмен, управляемый данными: как аналитика революционизирует профессиональный спорт</a>
+                        </h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Большие данные меняют все: от тренировочных режимов до тактики на игровом поле.</p>
+                        <a href="articles/sports/sample-article-2.html" class="inline-block mt-4 text-accent font-bold uppercase tracking-wider text-xs">Читать далее &rarr;</a>
+                    </div>
+                </div>
+
+                <!-- More article cards can be added here -->
+
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="text-center py-10 mt-8 border-t bg-gray-800 text-white">
+            <p>&copy; 2024 Главная Газета – Все права защищены.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
